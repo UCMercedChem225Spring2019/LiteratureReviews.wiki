@@ -11,3 +11,5 @@ Basis Set v. Level of Theory Chart gives a good portrait of how close one can ap
 # Keywords
 
 quantum,methods,chemistry,hartree,fock,wavefunction,post,theoretical,models,experimental,basis,sets,coefficients,scf,field,roothan,energy,states,gaussian,dft, good delineation of why each of level of theory is important
+
+[images/wordcloud-pople.png wordcloud-Angew.Chem.Int.Ed.38.1894.1999.png]
