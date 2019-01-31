@@ -2,6 +2,8 @@
 
 **Discussed on January 30, 2019.**
 
+[[images/wordcloud-Annu.Rev.Phys.Chem.70.000.2019.png]]
+
 # Description
 
 This review article stresses the importance of getting "the right answer for the right reason" in theoretical chemistry. Davidson points out flaws in semi-empirical reasoning and the black-box approach and provides solutions to these problems. The author gives a synopsis of several of his research projects.
