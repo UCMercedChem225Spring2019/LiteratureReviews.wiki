@@ -8,5 +8,5 @@ This article provides a state-of-art overview (at the time) of the different met
 On the inclusion of quantum Monte Carlo, the authors treat it as a supplement to the non-stochastic methods discussed in depth. This topical feature is likely attributed to Anderson's contributions to the field of quantum statistical mechanics. 
 
 # Keywords
-
 Electron correlation; HF; size-consistency; single reference; multireference; quantum Monte Carlo; CI; QCI; Metropolis sampling; Bell labs; MP2; MP4; CCSD(T); G2; full CI
+
