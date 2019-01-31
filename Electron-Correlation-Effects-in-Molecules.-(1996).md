@@ -9,4 +9,4 @@ On the inclusion of quantum Monte Carlo, the authors treat it as a supplement to
 
 # Keywords
 
-Electron correlation; HF; size-consistency; single reference; multireference; quantum Monte Carlo
+Electron correlation; HF; size-consistency; single reference; multireference; quantum Monte Carlo; CI; QCI; Metropolis sampling
