@@ -1,7 +1,7 @@
 Welcome to the LiteratureReviews wiki!
 
 # Overview
-This Wiki provides a set of summaries for a selection of quantum chemistry (and related theory) literature. Each summary is the result of a student-led discussion session made up of members of UC Merced's Department of Chemistry & Chemical Biology and the Center for Chemical Computation and Theory. Below, we provide a list papers given in the order they were discussed. Each paper has a corresponding page in the Wiki. Additionally, the Wiki contains an author index here. The repository also contains a $\BibTeX$ file of all the papers discussed.
+This Wiki provides a set of summaries for a selection of quantum chemistry (and related theory) literature. Each summary is the result of a student-led discussion session made up of members of UC Merced's Department of Chemistry & Chemical Biology and the Center for Chemical Computation and Theory. Below, we provide a list papers given in the order they were discussed. Each paper has a corresponding page in the Wiki. Additionally, the Wiki contains an author index here. The repository also contains a BibTeX file of all the papers discussed.
 
 # List of Papers in Order of Discussion
 ## February 6, 2019
