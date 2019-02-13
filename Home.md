@@ -4,6 +4,12 @@ Welcome to the LiteratureReviews wiki!
 This Wiki provides a set of summaries for a selection of quantum chemistry (and related theory) literature. Each summary is the result of a student-led discussion session made up of members of UC Merced's Department of Chemistry & Chemical Biology and the Center for Chemical Computation and Theory. Below, we provide a list papers given in the order they were discussed. Each paper has a corresponding page in the Wiki. Additionally, the Wiki contains an author index here. The repository also contains a BibTeX file of all the papers discussed.
 
 # List of Papers in Order of Discussion
+
+## February 13,2019
+  - B. Chan, J. Deng, and L. Radom, "G4 (MP2)-6x: A cost-effective improvement to G4 (MP2)", _J. Chem. Theory Comput._ __7__, 112–120 (2010). DOI:[10.1021/ct100542x](http://doi.org/10.1021/ct100542x).
+  - A. P. Scott and L. Radom, "Harmonic Vibrational Frequencies:  An Evaluation of Hartree−Fock, Møller−Plesset, Quadratic Configuration Interaction, Density Functional Theory, and Semiempirical Scale Factors" _J. Phys. Chem._ __100__, 16502-16513 (1996). DOI: [10.1021/jp960976r](http://doi.org/10.1021/jp960976r).
+  - J. A. Pople, "Electronic states and wave functions associated with orbital energy crossing", _Int. J. Quantum Chem._ __5(S5)__, 175–182 (1979). DOI:[10.1002/qua.560050823](http://doi.org/10.1002/qua.560050823).
+
 ## February 6, 2019
   - J. Martin, J. Baker, and P. Pulay,"Comments on the molecular geometry of ferrocene: The dangers of using quantum chemistry programs as black boxes", _J. Comp. Chem._ __30__, 881-883 (2009). DOI: [10.1002/jcc.21106](http://doi.org/10.1002/jcc.21106).
     - __Lead Presenter: V. Martinetto__
