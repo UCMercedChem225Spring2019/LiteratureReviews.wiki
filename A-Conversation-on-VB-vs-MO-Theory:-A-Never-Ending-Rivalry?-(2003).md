@@ -6,4 +6,6 @@
 
 This paper framed as a conversation between the three authors explores impact, importance and history of Valence Bond theory and molecular orbital theory. The history of the two theories, why valence bond went out of fashion and how it has been making a resurgence are discussed with the ultimate conclusion being that the two theories are seen as being complimentary and useful
 
+# Keywords
+
 Valence bond; Molecular orbital; Conversation
