@@ -1,4 +1,4 @@
-**Full Citation:** E. R. Davidson, "The Right Answer for the Right Reason: My Personal Goal for Quantum Chemistry", _Annu. Rev. Phys. Chem._ __70__, in press (2019). DOI: [10.1146/annurev-physchem-042018-052300](https://doi.org/10.1146/annurev-physchem-042018-052300).
+**Full Citation:** R. Hoffmann, P. v. R. Schleyer, and H. F. Schaefer, "Predicting Molecules—More Realism, Please!", _Angew. Chem. Int. Ed._ __47__, 7164–7167 (2008). DOI:  [10.1002/anie.200801206](http://doi.org/10.1002/anie.200801206).
 
 **Discussed on February 20, 2019.**
 
