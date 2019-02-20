@@ -1,4 +1,4 @@
-**Full Citation:** E. R. Davidson, "The Right Answer for the Right Reason: My Personal Goal for Quantum Chemistry", _Annu. Rev. Phys. Chem._ __70__, in press (2019). DOI: [10.1146/annurev-physchem-042018-052300](https://doi.org/10.1146/annurev-physchem-042018-052300).
+**Full Citation:** R. Hoffmann, S. Shaik, S., and P. C. Hiberty, "A Conversation on VB vs MO Theory: A Never-Ending Rivalry?", _Acc. Chem. Res._ __36__, 750–756 (2003). DOI:  [10.1021/ar030162a](http://doi.org/10.1021/ar030162a).
 
 **Discussed on February 20, 2019.**
 
