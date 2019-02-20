@@ -4,8 +4,8 @@
 
 # Description
 
-ADD COMMENTS HERE
+Hoffman discusses a contentious matter--the development of a frontier orbital explanation of electrocyclic reactions.  Hoffman inferred that the orbital symmetry of the HOMO was somehow important to describe these types of reactions. He then consulted E.J.Corey and R. B. Woodward at various stages in the development of this model. Arguments about how their professional relationships affected the attribution of credit are discussed.
 
 # Keywords
 
-ADD KEYWORDS HERE; SEMICOLON SEPARATED
+Woodward; Hoffman; Corey; electrocyclic reactions; frontier orbitals; orbital symmetry; pericyclic reactions; history of science; theoretical chemistry
