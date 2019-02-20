@@ -8,4 +8,4 @@ This appeal sets up a set of stringent criteria, from the perspective of seasone
 
 # Keywords
 
-ADD KEYWORDS HERE; SEMICOLON SEPARATED
+chemical accuracy; molecule prediction; thermodynamic stability; kinetic stability; computational chemistry
