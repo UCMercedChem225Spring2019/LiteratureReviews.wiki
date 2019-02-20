@@ -1,4 +1,4 @@
-**Full Citation:** E. R. Davidson, "The Right Answer for the Right Reason: My Personal Goal for Quantum Chemistry", _Annu. Rev. Phys. Chem._ __70__, in press (2019). DOI: [10.1146/annurev-physchem-042018-052300](https://doi.org/10.1146/annurev-physchem-042018-052300).
+**Full Citation:** R. Hoffmann, "Editorial: What, Another Nobel Prize in Chemistry to a Nonchemist?", _Angew. Chem. Int. Ed._ __51__, 1734–1735 (2012). DOI:  [10.1002/anie.201108514](http://doi.org/10.1002/anie.201108514).
 
 **Discussed on February 20, 2019.**
 
