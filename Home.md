@@ -5,6 +5,15 @@ This Wiki provides a set of summaries for a selection of quantum chemistry (and 
 
 # List of Papers in Order of Discussion
 
+## March 13, 2019
+  - E. R. Davidson, "The iterative calculation of a few of the lowest eigenvalues and corresponding eigenvectors of large real-symmetric matrices", J. Comput. Phys. 17, 78-84 (1975). DOI: [10.1016/0021-9991(75)90065-0](http://doi.org/10.1016/0021-9991(75)90065-0).
+
+## March 6, 2019
+  - 
+
+## February 27, 2019
+  - 
+
 ## February 20, 2019
   - R. Hoffmann, S. Shaik, S., and P. C. Hiberty, "A Conversation on VB vs MO Theory: A Never-Ending Rivalry?", _Acc. Chem. Res._ __36__, 750–756 (2003). DOI:  [10.1021/ar030162a](http://doi.org/10.1021/ar030162a).
   - R. Hoffmann, P. v. R. Schleyer, and H. F. Schaefer, "Predicting Molecules—More Realism, Please!", _Angew. Chem. Int. Ed._ __47__, 7164–7167 (2008). DOI:  [10.1002/anie.200801206](http://doi.org/10.1002/anie.200801206).
