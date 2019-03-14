@@ -1,4 +1,4 @@
-**Full Citation:** P. Pulay, "Convergence acceleration of iterative sequences. the case of scf iteration", Chem. Phys. Lett. 73, 393-398 (1980). DOI: 10.1016/0009-2614(80)80396-4.
+**Full Citation:** P. Pulay, "Convergence acceleration of iterative sequences. the case of scf iteration", Chem. Phys. Lett. 73, 393-398 (1980). DOI: [10.1016/0009-2614(80)80396-4](http://doi.org/10.1016/0009-2614(80)80396-4).
 
 **Discussed on February 27, 2019**
 
