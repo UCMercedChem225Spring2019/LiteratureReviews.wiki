@@ -9,10 +9,10 @@ This Wiki provides a set of summaries for a selection of quantum chemistry (and 
   - E. R. Davidson, "The iterative calculation of a few of the lowest eigenvalues and corresponding eigenvectors of large real-symmetric matrices", J. Comput. Phys. 17, 78-84 (1975). DOI: [10.1016/0021-9991(75)90065-0](http://doi.org/10.1016/0021-9991(75)90065-0).
 
 ## March 6, 2019
-  - 
+  - J. Almlöf, K. Faegri, and K. Korsell, "Principles for a direct SCF approach to LCAO–MO ab‐initio calculations", J. Comput. Chem. 3, 385–399 (1982). DOI: [10.1002/jcc.540030314](http://doi.org/10.1002/jcc.540030314).
 
 ## February 27, 2019
-  - 
+  - P. Pulay, "Convergence acceleration of iterative sequences. the case of scf iteration", Chem. Phys. Lett. 73, 393-398 (1980). DOI: [10.1016/0009-2614(80)80396-4](http://doi.org/10.1016/0009-2614(80)80396-4).
 
 ## February 20, 2019
   - R. Hoffmann, S. Shaik, S., and P. C. Hiberty, "A Conversation on VB vs MO Theory: A Never-Ending Rivalry?", _Acc. Chem. Res._ __36__, 750–756 (2003). DOI:  [10.1021/ar030162a](http://doi.org/10.1021/ar030162a).
