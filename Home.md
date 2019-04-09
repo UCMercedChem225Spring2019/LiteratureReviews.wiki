@@ -5,6 +5,9 @@ This Wiki provides a set of summaries for a selection of quantum chemistry (and 
 
 # List of Papers in Order of Discussion
 
+## March 20, 2019
+  - M. Head-Gordon, J. A. Pople, and M. J. Frisch, "MP2 Energy Evaluation by Direct Methods", Chem. Phys. Lett. 153, 503-506 (1988). DOI: [10.1016/0009-2614(88)85250-3](http://doi.org/10.1016/0009-2614(88)85250-3).
+
 ## March 13, 2019
   - E. R. Davidson, "The iterative calculation of a few of the lowest eigenvalues and corresponding eigenvectors of large real-symmetric matrices", J. Comput. Phys. 17, 78-84 (1975). DOI: [10.1016/0021-9991(75)90065-0](http://doi.org/10.1016/0021-9991(75)90065-0).
 
