@@ -5,6 +5,10 @@ This Wiki provides a set of summaries for a selection of quantum chemistry (and 
 
 # List of Papers in Order of Discussion
 
+## May 1, 2019
+  - J. D. Gezelter, "Open Source and Open Data Should Be Standard Practices", _J. Phys. Chem. Lett._ __6__, 1168-1169 (2015). DOI: [10.1021/acs.jpclett.5b00285](https://doi.org/10.1021/acs.jpclett.5b00285).
+  - A. I. Krylov, J. M. Herbert, F. Furche, M. Head-Gordon, P. J. Knowles, R. Lindh, F. R. Manby, P. Pulay, C.-K. Skylaris, and H.-J. Werner, "What Is the Price of Open-Source Software?", _J. Phys. Chem. Lett._ __6__, 2751-2754 (2015). DOI: [10.1021/acs.jpclett.5b01258](https://doi.org/10.1021/acs.jpclett.5b01258).
+
 ## March 20, 2019
   - M. Head-Gordon, J. A. Pople, and M. J. Frisch, "MP2 Energy Evaluation by Direct Methods", Chem. Phys. Lett. 153, 503-506 (1988). DOI: [10.1016/0009-2614(88)85250-3](http://doi.org/10.1016/0009-2614(88)85250-3).
 
@@ -18,10 +22,10 @@ This Wiki provides a set of summaries for a selection of quantum chemistry (and 
   - P. Pulay, "Convergence acceleration of iterative sequences. the case of scf iteration", Chem. Phys. Lett. 73, 393-398 (1980). DOI: [10.1016/0009-2614(80)80396-4](http://doi.org/10.1016/0009-2614(80)80396-4).
 
 ## February 20, 2019
-  - R. Hoffmann, S. Shaik, S., and P. C. Hiberty, "A Conversation on VB vs MO Theory: A Never-Ending Rivalry?", _Acc. Chem. Res._ __36__, 750–756 (2003). DOI:  [10.1021/ar030162a](http://doi.org/10.1021/ar030162a).
+  - R. Hoffmann, S. S. Shaik, and P. C. Hiberty, "A Conversation on VB vs MO Theory: A Never-Ending Rivalry?", _Acc. Chem. Res._ __36__, 750–756 (2003). DOI:  [10.1021/ar030162a](http://doi.org/10.1021/ar030162a).
   - R. Hoffmann, P. v. R. Schleyer, and H. F. Schaefer, "Predicting Molecules—More Realism, Please!", _Angew. Chem. Int. Ed._ __47__, 7164–7167 (2008). DOI:  [10.1002/anie.200801206](http://doi.org/10.1002/anie.200801206).
-  - R. Hoffmann, "Editorial: What, Another Nobel Prize in Chemistry to a Nonchemist?", _Angew. Chem. Int. Ed._ __51__, 1734–1735 (2012). DOI:  [10.1002/anie.201108514](http://doi.org/10.1002/anie.201108514)
-  - R. Hoffmann, "A Claim on the Development of the Frontier Orbital Explanation of Electrocyclic Reactions", _Angew. Chem. Int. Ed._ __43__, 6586–6590 (2004). DOI:  [10.1002/anie.200461440](http://doi.org/10.1002/anie.200461440)
+  - R. Hoffmann, "Editorial: What, Another Nobel Prize in Chemistry to a Nonchemist?", _Angew. Chem. Int. Ed._ __51__, 1734–1735 (2012). DOI:  [10.1002/anie.201108514](http://doi.org/10.1002/anie.201108514).
+  - R. Hoffmann, "A Claim on the Development of the Frontier Orbital Explanation of Electrocyclic Reactions", _Angew. Chem. Int. Ed._ __43__, 6586–6590 (2004). DOI:  [10.1002/anie.200461440](http://doi.org/10.1002/anie.200461440).
 
 ## February 13,2019
   - B. Chan, J. Deng, and L. Radom, "G4 (MP2)-6x: A cost-effective improvement to G4 (MP2)", _J. Chem. Theory Comput._ __7__, 112–120 (2010). DOI: [10.1021/ct100542x](http://doi.org/10.1021/ct100542x).
